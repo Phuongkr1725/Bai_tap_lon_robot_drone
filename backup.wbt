@@ -1,0 +1,1011 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Grass.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/rocks/protos/Rock.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/Barn.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/trees/protos/Cypress.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/plants/protos/FlowerPot.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/animals/protos/Cow.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/pallet/protos/WoodenPalletStack.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/animals/protos/Sheep.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/animals/protos/Dog.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/animals/protos/Deer.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/animals/protos/Horse.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/animals/protos/Rabbit.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/lights/protos/CeilingSpotLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/lights/protos/FloorLight.proto"
+
+WorldInfo {
+  contactProperties [
+    ContactProperties {
+      material1 "passive_wheel"
+      coulombFriction [
+        0
+      ]
+    }
+  ]
+}
+Viewpoint {
+  orientation -0.09773420289533483 -0.9699143348446693 0.22296683306544962 5.441611252472374
+  position -12.282140885374254 -3.9937738069193545 6.30629119640434
+}
+TexturedBackground {
+}
+DEF GROUND Solid {
+  translation 0 0 2.7755575615628914e-17
+  children [
+    DEF GROUND_SHAPE Group {
+      children [
+        Pose {
+          translation -8 -8 0
+          children [
+            Shape {
+              appearance Grass {
+                type "mossy"
+                textureTransform TextureTransform {
+                  scale 8.5 8.5
+                }
+              }
+            }
+          ]
+        }
+        Shape {
+          appearance Grass {
+            type "mossy"
+            textureTransform TextureTransform {
+              scale 250 250
+            }
+          }
+          geometry Plane {
+            size 500 500
+          }
+        }
+      ]
+    }
+  ]
+  boundingObject USE GROUND_SHAPE
+}
+CeilingSpotLight {
+  translation -7.38692 -5.34362 0.04
+  rotation 0 0 1 -0.523595307179586
+  spotLightColor 0 0.333333 1
+}
+CeilingSpotLight {
+  translation -7.44459 -5.41683 0.04
+  rotation 0 0 1 -0.523595307179586
+  name "ceiling light(1)"
+  spotLightColor 0 0.333333 1
+}
+Horse {
+  translation -4.94221 -6.38516 4.44089e-16
+  scale 0.1
+}
+Horse {
+  translation -5.05687 -6.28804 2.66453e-15
+  rotation 0 0 1 2.46746
+  scale 0.1
+  name "horse(7)"
+}
+Horse {
+  translation -4.90775 -6.17466 1.77636e-15
+  rotation 0 0 1 -3.063055307179586
+  scale 0.1
+  name "horse(8)"
+}
+Horse {
+  translation -5.11771 -5.93161 -3.73035e-14
+  scale 0.1
+  name "horse(3)"
+}
+Horse {
+  translation -5.01351 -6.09111 -1.33227e-15
+  rotation 0 0 1 2.78816
+  scale 0.1
+  name "horse(5)"
+}
+Horse {
+  translation -4.87568 -5.89261 5.77316e-15
+  rotation 0 0 1 2.19257
+  scale 0.1
+  name "horse(4)"
+}
+Deer {
+  translation -6.65083 -6.5501 -8.88178e-15
+  scale 0.1
+}
+Deer {
+  translation -6.89102 -6.64598 -1.04361e-14
+  scale 0.1
+  name "deer(2)"
+}
+Deer {
+  translation -6.68479 -6.30164 -1.11022e-14
+  scale 0.1
+  name "deer(5)"
+}
+Deer {
+  translation -6.87574 -6.31104 -1.13243e-14
+  scale 0.1
+  name "deer(4)"
+}
+Deer {
+  translation -6.92789 -6.86295 -9.54791e-15
+  scale 0.1
+  name "deer(3)"
+}
+Deer {
+  translation -6.65082 -6.85394 -4.44089e-15
+  scale 0.1
+  name "deer(1)"
+}
+Dog {
+  translation -7.10941 -4.60962 -8.43769e-15
+  rotation 0 0 1 -1.5707953071795862
+  scale 0.15
+}
+Cow {
+  translation -7.91466 -5.78076 -1.93179e-14
+  scale 0.05
+}
+Cow {
+  translation -7.80549 -5.84007 -1.08802e-14
+  scale 0.05
+  name "cow(3)"
+}
+Cow {
+  translation -7.87011 -5.69223 -5.77319e-15
+  scale 0.05
+  name "cow(4)"
+}
+Cow {
+  translation -7.86487 -5.91211 -1.40998e-14
+  scale 0.05
+  name "cow(2)"
+}
+Cow {
+  translation -7.87001 -5.62359 -1.41553e-14
+  scale 0.05
+  name "cow(1)"
+}
+FlowerPot {
+  translation -5.20076 -7.43914 -6.66134e-16
+}
+FlowerPot {
+  translation -5.08624 -7.43184 1.60982e-15
+  name "flower pot(1)"
+}
+FlowerPot {
+  translation -5.14129 -7.87863 1.60982e-15
+  name "flower pot(19)"
+}
+FlowerPot {
+  translation -5.11609 -7.16169 -2.10942e-15
+  name "flower pot(2)"
+}
+FlowerPot {
+  translation -5.22463 -7.15896 -2.10942e-15
+  name "flower pot(22)"
+}
+FlowerPot {
+  translation -5.2308 -7.04693 -2.10942e-15
+  name "flower pot(21)"
+}
+FlowerPot {
+  translation -5.10338 -7.04877 -2.10942e-15
+  name "flower pot(16)"
+}
+FlowerPot {
+  translation -5.20265 -7.30024 -2.1094237467877974e-15
+  name "flower pot(20)"
+}
+FlowerPot {
+  translation -5.09204 -7.29961 -6.32828e-15
+  name "flower pot(3)"
+}
+FlowerPot {
+  translation -5.21187 -6.93513 -6.32828e-15
+  name "flower pot(4)"
+}
+FlowerPot {
+  translation -5.07854 -6.81392 -6.32828e-15
+  name "flower pot(5)"
+}
+FlowerPot {
+  translation -4.58556 -6.9229 -9.4369e-15
+  name "flower pot(7)"
+}
+FlowerPot {
+  translation -4.59743 -6.80654 -1.65423e-14
+  name "flower pot(9)"
+}
+FlowerPot {
+  translation -4.706 -6.80328 -1.70974e-14
+  name "flower pot(11)"
+}
+FlowerPot {
+  translation -4.57859 -7.29907 -3.44169e-14
+  name "flower pot(10)"
+}
+FlowerPot {
+  translation -4.68714 -7.423 -3.53051e-14
+  name "flower pot(14)"
+}
+FlowerPot {
+  translation -4.64114 -7.87283 -3.53051e-14
+  name "flower pot(17)"
+}
+FlowerPot {
+  translation -4.89231 -7.87284 -3.53051e-14
+  name "flower pot(18)"
+}
+FlowerPot {
+  translation -4.57663 -7.43076 -3.53051e-14
+  name "flower pot(15)"
+}
+FlowerPot {
+  translation -4.59252 -7.17683 -3.53051e-14
+  name "flower pot(13)"
+}
+FlowerPot {
+  translation -4.70767 -7.30387 -3.53051e-14
+  name "flower pot(28)"
+}
+FlowerPot {
+  translation -4.71776 -7.18779 -3.53051e-14
+  name "flower pot(25)"
+}
+FlowerPot {
+  translation -4.71186 -7.06552 -3.53051e-14
+  name "flower pot(26)"
+}
+FlowerPot {
+  translation -4.60763 -7.07095 -3.53051e-14
+  name "flower pot(27)"
+}
+FlowerPot {
+  translation -4.70608 -6.92686 -1.75415e-14
+  name "flower pot(12)"
+}
+FlowerPot {
+  translation -5.648 -5.3506 -7.21646e-15
+  name "flower pot(8)"
+}
+FlowerPot {
+  translation -5.20794 -6.81257 -6.32828e-15
+  name "flower pot(23)"
+}
+FlowerPot {
+  translation -5.65244 -5.62634 -8.10464e-15
+  name "flower pot(24)"
+}
+FlowerPot {
+  translation -5.0906 -6.93503 -6.32828e-15
+  name "flower pot(6)"
+}
+Sheep {
+  translation -6.19182 -7.33751 -6.66134e-16
+  rotation 0 0 -1 1.8325953071795864
+  scale 0.1
+}
+Sheep {
+  translation -6.37493 -7.32801 -6.66134e-16
+  rotation 0 0 -1 1.8325953071795864
+  scale 0.1
+  name "sheep(5)"
+}
+Sheep {
+  translation -6.31938 -7.41402 -6.66134e-16
+  rotation 0 0 -1 1.8325953071795864
+  scale 0.1
+  name "sheep(6)"
+}
+Sheep {
+  translation -6.33351 -7.58867 -6.66134e-16
+  rotation 0 0 -1 1.8325953071795864
+  scale 0.1
+  name "sheep(4)"
+}
+Sheep {
+  translation -6.15824 -7.55421 -6.66134e-16
+  rotation 0 0 -1 1.8325953071795864
+  scale 0.1
+  name "sheep(3)"
+}
+Sheep {
+  translation -6.12566 -7.37433 -1.9984e-15
+  rotation 0 0 -1 1.8325953071795864
+  scale 0.1
+  name "sheep(2)"
+}
+Sheep {
+  translation -6.39379 -7.5313 -6.66134e-16
+  rotation 0 0 -1 1.8325953071795864
+  scale 0.1
+  name "sheep(1)"
+}
+Rock {
+  translation -5.70633 -6.60591 -0.037219
+  rotation 0 1 0 0.0980463
+  name "rock (1)"
+  type "flat"
+}
+Rock {
+  translation -5.85524 -6.61307 -0.037219
+  rotation 0 1 0 0.0980463
+  name "rock (5)"
+  type "flat"
+}
+Rock {
+  translation -5.89938 -6.3997 -0.037219
+  rotation 0 1 0 0.0980463
+  name "rock (8)"
+  type "flat"
+}
+Rock {
+  translation -5.70923 -6.43813 -0.037219
+  rotation -0.04896447911155838 0.03991668297138421 0.9980025742481307 1.77565
+  name "rock (9)"
+  type "flat"
+}
+Rock {
+  translation -5.85801 -6.79511 2.88658e-15
+  rotation 0 0 1 1.309
+  name "rock (2)"
+  type "flat"
+}
+Rock {
+  translation -5.66152 -6.80419 2.88658e-15
+  rotation 0 0 1 1.309
+  name "rock (11)"
+  type "flat"
+}
+Rock {
+  translation -6.77028 -4.76044 2.88658e-15
+  rotation 0 0 1 1.309
+  name "rock (7)"
+  type "flat"
+}
+Rock {
+  translation -7.23352 -7.38316 4.66291e-15
+  rotation 0.13259998491012256 -0.13259998491012256 -0.982259888218831 0
+  name "rock (3)"
+  type "flat"
+}
+Rock {
+  translation -6.50652 -4.79169 -3.2041e-13
+  rotation 0.13259998491012256 -0.13259998491012256 -0.982259888218831 0
+  name "rock (6)"
+  type "flat"
+}
+Rock {
+  translation -6.5136 -4.7136 -3.2041e-13
+  rotation 0.13259998491012256 -0.13259998491012256 -0.982259888218831 0
+  name "rock (10)"
+  type "flat"
+}
+Rock {
+  translation -7.29973 -7.36578 8.88178e-16
+  rotation 0 0 1 2.93216
+  name "rock (4)"
+  type "flat"
+}
+Barn {
+  translation -7.82607 -4.24781 2.22045e-16
+  rotation 0 0 -1 1.5708003061004252
+  scale 0.05
+}
+E-puck {
+  hidden position_0_0 10855.236989544203
+  hidden position_0_1 1478.416087804475
+  hidden rotation_1 0 -1 0 2.1072212621229167
+  hidden rotation_2 0 0.9999999999999999 0 2.094564624642377
+  translation -7.366442038584073 -5.67064423027182 -6.395229003657542e-05
+  rotation -1.3745522634542357e-06 1.1395047322719366e-06 0.9999999999984062 1.756341920498013
+  controller "djikstra"
+  supervisor TRUE
+}
+Cypress {
+  translation -5.59946 -7.78372 1.33227e-13
+  scale 0.1
+}
+Cypress {
+  translation -5.58555 -7.90934 1.41665e-13
+  name "cypress tree(50)"
+  scale 0.1
+}
+Cypress {
+  translation -5.68865 -7.90429 1.31006e-13
+  name "cypress tree(51)"
+  scale 0.1
+}
+Cypress {
+  translation -5.72294 -7.77538 1.51435e-13
+  name "cypress tree(49)"
+  scale 0.1
+}
+Cypress {
+  translation -5.71984 -7.58828 1.23901e-13
+  name "cypress tree(37)"
+  scale 0.1
+}
+Cypress {
+  translation -5.62481 -7.60487 1.70974e-13
+  name "cypress tree(47)"
+  scale 0.1
+}
+Cypress {
+  translation -5.57707 -7.70352 1.93623e-13
+  name "cypress tree(45)"
+  scale 0.1
+}
+Cypress {
+  translation -5.69482 -7.69284 1.86073e-13
+  name "cypress tree(48)"
+  scale 0.1
+}
+Cypress {
+  translation -5.62481 -7.60487 1.70974e-13
+  name "cypress tree(46)"
+  scale 0.1
+}
+Cypress {
+  translation -5.45503 -7.92464 1.73194e-13
+  name "cypress tree(36)"
+  scale 0.1
+}
+Cypress {
+  translation -5.32876 -7.90402 1.55431e-13
+  name "cypress tree(53)"
+  scale 0.1
+}
+Cypress {
+  translation -5.39485 -7.85696 1.55875e-13
+  name "cypress tree(52)"
+  scale 0.1
+}
+Cypress {
+  translation -7.5506 -7.47758 -6.66134e-15
+  name "cypress tree(35)"
+  scale 0.1
+}
+Cypress {
+  translation -7.54293 -7.373 -6.66134e-15
+  name "cypress tree(1)"
+  scale 0.1
+}
+Cypress {
+  translation -7.73935 -7.29567 -6.21726e-15
+  name "cypress tree(3)"
+  scale 0.1
+}
+Cypress {
+  translation -7.73729 -7.45522 -6.88339e-15
+  name "cypress tree(6)"
+  scale 0.1
+}
+Cypress {
+  translation -7.7436 -7.37334 -7.54952e-15
+  name "cypress tree(5)"
+  scale 0.1
+}
+Cypress {
+  translation -7.54896 -7.26946 -7.66054e-15
+  name "cypress tree(2)"
+  scale 0.1
+}
+Cypress {
+  translation -7.53276 -7.1274 -7.88258e-15
+  name "cypress tree(4)"
+  scale 0.1
+}
+Cypress {
+  translation -7.5347 -7.0384 -8.10462e-15
+  name "cypress tree(8)"
+  scale 0.1
+}
+Cypress {
+  translation -7.75267 -7.02399 -7.66054e-15
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(7)"
+  scale 0.1
+}
+Cypress {
+  translation -7.72983 -6.62258 -7.21645e-15
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(12)"
+  scale 0.1
+}
+Cypress {
+  translation -7.73412 -6.52361 -2.55351e-15
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(14)"
+  scale 0.1
+}
+Cypress {
+  translation -7.55236 -6.53508 -1.21014e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(13)"
+  scale 0.1
+}
+Cypress {
+  translation -6.18018 -4.71564 -1.74305e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(28)"
+  scale 0.1
+}
+Cypress {
+  translation -7.15767 -5.38085 -1.21014e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(18)"
+  scale 0.1
+}
+Cypress {
+  translation -7.67643 -4.85383 -1.38778e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(27)"
+  scale 0.1
+}
+Cypress {
+  translation -7.57074 -4.79141 -1.21014e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(20)"
+  scale 0.1
+}
+Cypress {
+  translation -7.68756 -4.92988 -1.21014e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(25)"
+  scale 0.1
+}
+Cypress {
+  translation -7.1317 -5.62509 -1.21014e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(26)"
+  scale 0.1
+}
+Cypress {
+  translation -6.9333 -5.62303 1.18795e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(29)"
+  scale 0.1
+}
+Cypress {
+  translation -7.20001 -5.48113 1.18795e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(31)"
+  scale 0.1
+}
+Cypress {
+  translation -7.03179 -5.49346 7.43861e-15
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(32)"
+  scale 0.1
+}
+Cypress {
+  translation -7.21643 -5.70327 1.36559e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(33)"
+  scale 0.1
+}
+Cypress {
+  translation -6.96657 -5.33813 1.09913e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(34)"
+  scale 0.1
+}
+Cypress {
+  translation -7.1317 -5.62509 -1.21014e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(30)"
+  scale 0.1
+}
+Cypress {
+  translation -6.90478 -5.38131 -1.21014e-14
+  rotation 0 0 -1 0.523595
+  name "cypress tree(19)"
+  scale 0.1
+}
+Cypress {
+  translation -7.55394 -6.62904 -7.4385e-15
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(17)"
+  scale 0.1
+}
+Cypress {
+  translation -7.5445 -6.71776 -7.66054e-15
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(16)"
+  scale 0.1
+}
+Cypress {
+  translation -7.5445 -6.71776 -7.66054e-15
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(38)"
+  scale 0.1
+}
+Cypress {
+  translation -6.07401 -4.61941 -1.38778e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(15)"
+  scale 0.1
+}
+Cypress {
+  translation -5.9304 -4.60942 -1.12133e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(39)"
+  scale 0.1
+}
+Cypress {
+  translation -5.92426 -4.70632 -1.38778e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(40)"
+  scale 0.1
+}
+Cypress {
+  translation -5.68717 -4.61879 -3.69705e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(41)"
+  scale 0.1
+}
+Cypress {
+  translation -5.60659 -4.68273 -5.02932e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(42)"
+  scale 0.1
+}
+Cypress {
+  translation -5.67387 -4.68305 -1.29897e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(43)"
+  scale 0.1
+}
+Cypress {
+  translation -5.9304 -4.60942 -1.12133e-14
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(44)"
+  scale 0.1
+}
+Cypress {
+  translation -7.54182 -6.921 -7.66054e-15
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(22)"
+  scale 0.1
+}
+Cypress {
+  translation -7.74828 -6.93381 -7.66054e-15
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(23)"
+  scale 0.1
+}
+Cypress {
+  translation -7.74667 -6.83528 -7.66054e-15
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(24)"
+  scale 0.1
+}
+Cypress {
+  translation -7.72556 -6.72052 -7.66054e-15
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(21)"
+  scale 0.1
+}
+Cypress {
+  translation -7.74197 -7.11888 -7.66054e-15
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(11)"
+  scale 0.1
+}
+Cypress {
+  translation -7.74435 -7.19491 -7.66054e-15
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(10)"
+  scale 0.1
+}
+Cypress {
+  translation -7.53727 -7.198 -7.66054e-15
+  rotation 0 0 1 -0.523595307179586
+  name "cypress tree(9)"
+  scale 0.1
+}
+WoodenPalletStack {
+  translation -5.40729 -4.78115 8.99279e-15
+  rotation 0 0 -1 0.215982
+  palletSize 0.1 0.2 0.01
+}
+WoodenPalletStack {
+  translation -5.1737 -4.76798 -6.91669e-14
+  rotation 0 0 1 2.8797996938995745
+  name "wooden pallet stack(1)"
+  palletSize 0.1 0.2 0.01
+}
+WoodenBox {
+  translation -5.25954 -6.12023 0.03
+  rotation 0 0 1 -1.5707953071795862
+  name "wooden box(1)"
+  size 0.75 0.0025 0.05
+}
+WoodenBox {
+  translation -4.75337 -6.11409 0.03
+  rotation 0 0 1 -1.5707953071795862
+  name "wooden box(20)"
+  size 0.75 0.0025 0.05
+}
+WoodenBox {
+  translation -6.51988 -6.61788 0.03
+  rotation 0 0 1 -1.5707953071795862
+  name "wooden box(7)"
+  size 0.75 0.0025 0.05
+}
+WoodenBox {
+  translation -7.00912 -6.62076 0.03
+  rotation 0 0 1 -1.5707953071795862
+  name "wooden box(8)"
+  size 0.75 0.0025 0.05
+}
+WoodenBox {
+  translation -6.76345 -6.99191 0.03
+  rotation 0 0 1 3.14159
+  name "wooden box(9)"
+  size 0.5 0.0025 0.05
+}
+WoodenBox {
+  translation -6.26237 -7.25039 0.03
+  rotation 0 0 1 3.14159
+  name "wooden box(11)"
+  size 0.5 0.0025 0.05
+}
+WoodenBox {
+  translation -5.77167 -5.50334 0.03
+  rotation 0 0 -1 -1.5707953071795862
+  name "wooden box(16)"
+  size 0.5 0.0025 0.05
+}
+WoodenBox {
+  translation -6.50765 -5.50582 0.03
+  rotation 0 0 -1 -1.5707953071795862
+  name "wooden box(19)"
+  size 0.5 0.0025 0.05
+}
+WoodenBox {
+  translation -8.01671 -5.9723 0.03
+  rotation 0 0 -1 -1.5707953071795862
+  name "wooden box(21)"
+  size 1 0.0025 0.05
+}
+WoodenBox {
+  translation -8.01688 -6.97167 0.03
+  rotation 0 0 -1 -1.5707953071795862
+  name "wooden box(23)"
+  size 1 0.0025 0.05
+}
+WoodenBox {
+  translation -7.52082 -8.04304 0.03
+  rotation 0 0 1 -5.307179586466759e-06
+  name "wooden box(24)"
+  size 1 0.0025 0.05
+}
+WoodenBox {
+  translation -6.52395 -8.04051 0.03
+  rotation 0 0 -1 5.30716e-06
+  name "wooden box(26)"
+  size 1 0.0025 0.05
+}
+WoodenBox {
+  translation -5.53169 -8.04015 0.03
+  rotation 0 0 -1 5.30716e-06
+  name "wooden box(27)"
+  size 1 0.0025 0.05
+}
+WoodenBox {
+  translation -4.92659 -8.04055 0.03
+  rotation 0 0 -1 5.30716e-06
+  name "wooden box(28)"
+  size 1 0.0025 0.05
+}
+WoodenBox {
+  translation -4.43679 -7.54659 0.03
+  rotation 0 0 1 -1.5708053071795867
+  name "wooden box(29)"
+  size 1 0.0025 0.05
+}
+WoodenBox {
+  translation -4.43722 -6.54727 0.03
+  rotation 0 0 1 -1.5708053071795867
+  name "wooden box(30)"
+  size 1 0.0025 0.05
+}
+WoodenBox {
+  translation -4.43827 -5.54765 0.03
+  rotation 0 0 1 -1.5708053071795867
+  name "wooden box(31)"
+  size 1 0.0025 0.05
+}
+WoodenBox {
+  translation -4.43464 -4.96758 0.03
+  rotation 0 0 1 -1.5708053071795867
+  name "wooden box(32)"
+  size 1 0.0025 0.05
+}
+WoodenBox {
+  translation -6.1486 -4.47167 0.03
+  rotation 0 0 1 3.14158
+  name "wooden box(33)"
+  size 1 0.0025 0.05
+}
+WoodenBox {
+  translation -5.15196 -4.47157 0.03
+  rotation 0 0 1 3.14158
+  name "wooden box(35)"
+  size 1 0.0025 0.05
+}
+WoodenBox {
+  translation -4.92878 -4.46862 0.03
+  rotation 0 0 1 3.14158
+  name "wooden box(36)"
+  size 1 0.0025 0.05
+}
+WoodenBox {
+  translation -7.13968 -4.46925 0.03
+  rotation 0 0 1 3.14158
+  name "wooden box(34)"
+  size 1 0.0025 0.05
+}
+WoodenBox {
+  translation -8.01913 -7.54996 0.03
+  rotation 0 0 -1 -1.5707953071795862
+  name "wooden box(25)"
+  size 1 0.0025 0.05
+}
+WoodenBox {
+  translation -8.01701 -4.97187 0.03
+  rotation 0 0 -1 -1.5707953071795862
+  name "wooden box(22)"
+  size 1 0.0025 0.05
+}
+FloorLight {
+  translation -8.01321 -5.99478 -1.11022e-15
+  scale 0.1
+  pointLightRadius 0
+}
+FloorLight {
+  translation -7.99487 -5.48086 -1.44329e-15
+  rotation 0 0 1 2.8798
+  name "floor light(1)"
+  scale 0.1
+  pointLightRadius 0
+}
+WoodenBox {
+  translation -6.1393 -5.2489 0.03
+  rotation 0 0 1 3.14159
+  name "wooden box(18)"
+  size 0.75 0.0025 0.05
+}
+WoodenBox {
+  translation -6.14214 -5.74938 0.03
+  rotation 0 0 1 3.14159
+  name "wooden box(17)"
+  size 0.75 0.0025 0.05
+}
+WoodenBox {
+  translation -6.26681 -7.74111 0.03
+  rotation 0 0 1 3.14159
+  name "wooden box(12)"
+  size 0.5 0.0025 0.05
+}
+WoodenBox {
+  translation -6.5049 -7.49778 0.03
+  rotation 0 0 -1 -1.5707953071795862
+  name "wooden box(13)"
+  size 0.5 0.0025 0.05
+}
+WoodenBox {
+  translation -6.02181 -7.49257 0.03
+  rotation 0 0 -1 -1.5707953071795862
+  name "wooden box(15)"
+  size 0.5 0.0025 0.05
+}
+Rabbit {
+  translation -6.41003 -5.62627 -1.08801e-14
+  scale 0.25
+}
+Rabbit {
+  translation -5.93169 -5.67047 2.02061e-14
+  scale 0.25
+  name "rabbit(5)"
+}
+Rabbit {
+  translation -6.18408 -5.64953 9.99209e-15
+  scale 0.25
+  name "rabbit(8)"
+}
+Rabbit {
+  translation -5.94931 -5.5616 -1.0436e-14
+  scale 0.25
+  name "rabbit(10)"
+}
+Rabbit {
+  translation -6.10042 -5.60769 -2.28705e-14
+  scale 0.25
+  name "rabbit(9)"
+}
+Rabbit {
+  translation -6.12934 -5.45785 -1.08801e-14
+  scale 0.25
+  name "rabbit(11)"
+}
+Rabbit {
+  translation -6.18623 -5.34951 -1.08801e-14
+  scale 0.25
+  name "rabbit(6)"
+}
+Rabbit {
+  translation -6.18623 -5.34951 -1.08801e-14
+  scale 0.25
+  name "rabbit(7)"
+}
+Rabbit {
+  translation -6.37101 -5.3565 -1.08801e-14
+  scale 0.25
+  name "rabbit(1)"
+}
+Rabbit {
+  translation -6.00135 -5.33056 3.39729e-14
+  scale 0.25
+  name "rabbit(2)"
+}
+Rabbit {
+  translation -5.88329 -5.37943 -4.75174e-14
+  scale 0.25
+  name "rabbit(3)"
+}
+Rabbit {
+  translation -6.34772 -5.40715 -1.11021e-14
+  scale 0.25
+  name "rabbit(4)"
+}
+WoodenBox {
+  translation -6.26681 -7.74111 0.03
+  rotation 0 0 1 3.14159
+  name "wooden box(14)"
+  size 0.5 0.0025 0.05
+}
+WoodenBox {
+  translation -6.76421 -6.24786 0.03
+  rotation 0 0 1 3.14159
+  name "wooden box(10)"
+  size 0.5 0.0025 0.05
+}
+WoodenBox {
+  translation -5.00219 -6.48836 0.03
+  name "wooden box(6)"
+  size 0.5 0.0025 0.05
+}
+WoodenBox {
+  translation -5.00081 -5.75 0.03
+  name "wooden box(5)"
+  size 0.5 0.0025 0.05
+}
+WoodenBox {
+  translation -7.89326 -5.49986 0.03
+  name "wooden box(4)"
+  size 0.25 0.0025 0.05
+}
+WoodenBox {
+  translation -7.8879 -5.98734 0.03
+  name "wooden box(3)"
+  size 0.25 0.0025 0.05
+}
+WoodenBox {
+  translation -7.77497 -5.74448 0.03
+  rotation 0 0 1 -1.5707953071795862
+  name "wooden box(2)"
+  size 0.5 0.0025 0.05
+}
+TexturedBackgroundLight {
+}
+TexturedBackgroundLight {
+}
